@@ -26,7 +26,6 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
       - run: npm install --global vercel@latest
       - run: vercel pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
       - run: vercel build --prod --token=${{ secrets.VERCEL_TOKEN }}
