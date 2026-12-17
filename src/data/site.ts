@@ -8,7 +8,7 @@ export const site = {
   email: import.meta.env.PUBLIC_CONTACT_EMAIL ?? 'abdelazize.fiddah.devops@gmail.com',
   github: import.meta.env.PUBLIC_GITHUB_URL ?? 'https://github.com/abdelazizfiddah-beep',
   linkedin: import.meta.env.PUBLIC_LINKEDIN_URL ?? 'https://www.linkedin.com/in/abdelazize-fiddah',
-  web3formsKey: import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '',
+  web3formsKey: import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '6cb11713-c2a4-4817-acaf-f3f24a9c9328',
 };
 
 export const nav = [
