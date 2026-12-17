@@ -76,7 +76,7 @@ La clé Web3Forms est publique par conception. Elle est liée à l'adresse e-mai
 
 ## Déploiement
 
-Hébergement sur Vercel, relié au dépôt par l'intégration Git (application GitHub de Vercel, accès limité à ce seul dépôt).
+Hébergement sur Cloudflare Pages, relié au dépôt par l'application GitHub de Cloudflare (accès limité à ce seul dépôt).
 
 - Chaque push sur `main` déclenche un déploiement en production.
 - Chaque pull request obtient une URL d'aperçu.
@@ -84,17 +84,17 @@ Hébergement sur Vercel, relié au dépôt par l'intégration Git (application G
 
 Mise en place :
 
-1. Importer le dépôt sur Vercel (`vercel.com/new`). Le preset Astro est détecté automatiquement.
-2. Dans `Settings > Environment Variables`, renseigner les variables `PUBLIC_*` (voir plus haut).
+1. Créer un projet Pages relié au dépôt : branche de production `main`, commande `npm run build`, dossier de sortie `dist`.
+2. Renseigner les variables `NODE_VERSION=22` et `PUBLIC_SITE_URL` (voir plus haut).
 3. Pousser sur `main`.
 
 ## Sécurité
 
-- En-têtes dans `vercel.json` : CSP stricte (`script-src 'self'`, `style-src 'self'`), `X-Frame-Options: DENY`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, HSTS.
-- Aucun secret dans le dépôt, aucun token de déploiement : l'intégration Git de Vercel s'en charge.
+- En-têtes dans `public/_headers` : CSP stricte (`script-src 'self'`, `style-src 'self'`), `X-Frame-Options: DENY`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, HSTS.
+- Aucun secret dans le dépôt, aucun token de déploiement : l'intégration Git de Cloudflare s'en charge.
 - Dependabot met à jour les dépendances npm et les actions GitHub.
 - Politique de signalement : voir `SECURITY.md`.
-- Vérifier les en-têtes après déploiement : `curl -sI https://VOTRE-SITE.vercel.app`.
+- Vérifier les en-têtes après déploiement : `curl -sI https://fiddah-devops.pages.dev`.
 
 ## Protection de la branche main
 
