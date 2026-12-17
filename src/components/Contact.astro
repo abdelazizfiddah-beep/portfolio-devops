@@ -1,0 +1,116 @@
+---
+import { site } from '../data/site';
+const formReady = site.web3formsKey.length > 0;
+---
+
+<section id="contact" class="mx-auto max-w-6xl px-5 py-20">
+  <h2 class="text-3xl font-bold tracking-tight">Parlons de votre projet</h2>
+  <p class="text-muted mt-3 max-w-2xl">
+    Dites-moi ce qui vous fait perdre du temps. Je vous réponds sous deux jours ouvrés, avec une
+    première piste, sans engagement.
+  </p>
+  <div class="mt-10 grid gap-10 md:grid-cols-5">
+    <div class="md:col-span-3">
+      {
+        formReady ? (
+          <form
+            id="contact-form"
+            action="https://api.web3forms.com/submit"
+            method="POST"
+            class="grid gap-4"
+          >
+            <input type="hidden" name="access_key" value={site.web3formsKey} />
+            <input type="hidden" name="subject" value="Nouveau message depuis le portfolio" />
+            <input
+              type="checkbox"
+              name="botcheck"
+              class="hidden"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+            />
+            <label class="grid gap-1.5 text-sm">
+              Nom
+              <input
+                name="name"
+                required
+                autocomplete="name"
+                class="border-line bg-surface rounded-lg border px-3 py-2.5"
+              />
+            </label>
+            <label class="grid gap-1.5 text-sm">
+              E-mail
+              <input
+                type="email"
+                name="email"
+                required
+                autocomplete="email"
+                class="border-line bg-surface rounded-lg border px-3 py-2.5"
+              />
+            </label>
+            <label class="grid gap-1.5 text-sm">
+              Votre besoin
+              <textarea
+                name="message"
+                rows="5"
+                required
+                class="border-line bg-surface rounded-lg border px-3 py-2.5"
+              />
+            </label>
+            <p class="text-muted text-xs">
+              Vos données servent uniquement à vous répondre. Détails dans les
+              <a href="/mentions-legales" class="underline">mentions légales</a>.
+            </p>
+            <button
+              type="submit"
+              class="bg-accent w-fit rounded-lg px-6 py-3 text-sm font-semibold text-white transition hover:brightness-110 disabled:opacity-60"
+            >
+              Envoyer
+            </button>
+            <p id="contact-status" role="status" aria-live="polite" class="mt-4 text-sm" />
+          </form>
+        ) : (
+          <p class="border-line bg-surface rounded-lg border p-5 text-sm">
+            Le formulaire s'active dès que la variable <code>PUBLIC_WEB3FORMS_KEY</code> est
+            renseignée. En attendant, écrivez-moi à{' '}
+            <a class="text-accent-soft underline" href={`mailto:${site.email}`}>
+              {site.email}
+            </a>
+            .
+          </p>
+        )
+      }
+    </div>
+    <aside class="md:col-span-2">
+      <ul class="grid gap-4 text-sm">
+        <li>
+          <span class="text-muted block">E-mail</span>
+          <a class="text-accent-soft underline underline-offset-4" href={`mailto:${site.email}`}>
+            {site.email}
+          </a>
+        </li>
+        <li>
+          <span class="text-muted block">Localisation</span>
+          {site.location}, interventions à distance en France et en Algérie
+        </li>
+        <li>
+          <span class="text-muted block">Réseaux</span>
+          <a
+            class="text-accent-soft underline underline-offset-4"
+            href={site.github}
+            target="_blank"
+            rel="noopener noreferrer">GitHub</a
+          >
+          ·
+          <a
+            class="text-accent-soft underline underline-offset-4"
+            href={site.linkedin}
+            target="_blank"
+            rel="noopener noreferrer">LinkedIn</a
+          >
+        </li>
+      </ul>
+    </aside>
+  </div>
+  {formReady && <script>import '../scripts/contact';</script>}
+</section>
