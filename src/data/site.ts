@@ -5,7 +5,7 @@ export const site = {
     'Freelance DevOps et automatisation IA pour TPE/PME en France et en Algérie. Pipelines CI/CD, Docker, automatisation de processus, agents IA. 30 ans de direction et de relation client.',
   locale: 'fr_FR',
   location: 'Allier (03), France',
-  email: import.meta.env.PUBLIC_CONTACT_EMAIL ?? 'contact@example.com',
+  email: import.meta.env.PUBLIC_CONTACT_EMAIL ?? 'abdelazize.fiddah.devops@gmail.com',
   github: import.meta.env.PUBLIC_GITHUB_URL ?? 'https://github.com/abdelazizfiddah-beep',
   linkedin: import.meta.env.PUBLIC_LINKEDIN_URL ?? 'https://www.linkedin.com/in/abdelazize-fiddah',
   web3formsKey: import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '',
