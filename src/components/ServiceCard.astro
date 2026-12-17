@@ -13,10 +13,8 @@ const { service } = Astro.props;
   <p class="text-muted mt-3 text-sm italic">{service.problem}</p>
   <p class="mt-3 text-sm">{service.benefit}</p>
   <ul class="mt-auto flex flex-wrap gap-2 pt-5" aria-label="Technologies">
-    {
-      service.tech.map((t) => (
-        <li class="border-line text-accent-soft rounded-full border px-2.5 py-0.5 text-xs">{t}</li>
-      ))
-    }
+    {service.tech.map((t) => (
+      <li class="border-line text-accent-soft rounded-full border px-2.5 py-0.5 text-xs">{t}</li>
+    ))}
   </ul>
 </article>

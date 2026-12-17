@@ -1,11 +1,11 @@
 const form = document.querySelector<HTMLFormElement>('#contact-form');
-const status = document.querySelector<HTMLElement>('#contact-status');
+const feedback = document.querySelector<HTMLElement>('#contact-status');
 const button = form?.querySelector<HTMLButtonElement>('button[type="submit"]');
 
 function setStatus(message: string, ok: boolean): void {
-  if (!status) return;
-  status.textContent = message;
-  status.className = ok ? 'mt-4 text-sm text-emerald-300' : 'mt-4 text-sm text-red-300';
+  if (!feedback) return;
+  feedback.textContent = message;
+  feedback.className = ok ? 'mt-4 text-sm text-emerald-300' : 'mt-4 text-sm text-red-300';
 }
 
 form?.addEventListener('submit', async (event) => {
@@ -24,7 +24,7 @@ form?.addEventListener('submit', async (event) => {
       form.reset();
       setStatus('Message envoyé. Je vous réponds sous deux jours ouvrés.', true);
     } else {
-      setStatus('L\'envoi a échoué. Écrivez-moi directement par e-mail.', false);
+      setStatus("L'envoi a échoué. Écrivez-moi directement par e-mail.", false);
     }
   } catch {
     setStatus('Connexion impossible. Écrivez-moi directement par e-mail.', false);
@@ -32,3 +32,4 @@ form?.addEventListener('submit', async (event) => {
     button.disabled = false;
   }
 });
+export {};

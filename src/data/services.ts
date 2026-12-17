@@ -8,23 +8,23 @@ export interface Service {
 export const services: Service[] = [
   {
     title: 'Mises en ligne sans stress',
-    problem: 'Chaque mise à jour du site ou de l\'application est un moment d\'angoisse.',
+    problem: "Chaque mise à jour du site ou de l'application est un moment d'angoisse.",
     benefit:
-      'Un pipeline qui teste et publie automatiquement. Une erreur est bloquée avant d\'atteindre vos clients.',
+      "Un pipeline qui teste et publie automatiquement. Une erreur est bloquée avant d'atteindre vos clients.",
     tech: ['GitHub Actions', 'GitLab CI'],
   },
   {
     title: 'Des applications qui tournent partout pareil',
     problem: '« Chez moi ça marche » : le classique qui coûte des heures.',
     benefit:
-      'Votre application est empaquetée une fois et se lance à l\'identique sur chaque machine ou serveur.',
+      "Votre application est empaquetée une fois et se lance à l'identique sur chaque machine ou serveur.",
     tech: ['Docker', 'Kubernetes'],
   },
   {
     title: 'Un serveur reconstruit en quelques minutes',
     problem: 'Le jour où le serveur tombe, personne ne sait plus comment il était configuré.',
     benefit:
-      'Votre infrastructure est décrite dans des fichiers versionnés. On la recrée à l\'identique, sans mémoire humaine.',
+      "Votre infrastructure est décrite dans des fichiers versionnés. On la recrée à l'identique, sans mémoire humaine.",
     tech: ['Terraform', 'Ansible'],
   },
   {
@@ -46,6 +46,6 @@ export const services: Service[] = [
     problem: 'Mots de passe partagés, sauvegardes jamais testées, accès jamais retirés.',
     benefit:
       'Un état des lieux clair, classé par urgence, puis les corrections les plus rentables mises en place.',
-    tech: ['DevSecOps', 'Linux', 'Tests d\'intrusion de base'],
+    tech: ['DevSecOps', 'Linux', "Tests d'intrusion de base"],
   },
 ];

@@ -19,7 +19,11 @@ const jsonLd = {
   description: site.description,
   url: Astro.site?.href,
   areaServed: ['FR', 'DZ'],
-  address: { '@type': 'PostalAddress', addressRegion: 'Auvergne-Rhône-Alpes', addressCountry: 'FR' },
+  address: {
+    '@type': 'PostalAddress',
+    addressRegion: 'Auvergne-Rhône-Alpes',
+    addressCountry: 'FR',
+  },
   sameAs: [site.github, site.linkedin],
 };
 ---

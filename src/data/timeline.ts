@@ -23,13 +23,13 @@ export const timeline: Step[] = [
     period: '10 ans',
     title: 'Commercial',
     detail:
-      'Deux sociétés. Prospection, négociation, fidélisation, pilotage d\'équipe, en direction ou adjoint.',
+      "Deux sociétés. Prospection, négociation, fidélisation, pilotage d'équipe, en direction ou adjoint.",
     direction: true,
   },
   {
     period: '11 ans',
     title: 'Grande distribution',
-    detail: 'Gestion, organisation, management d\'équipe et sens du résultat.',
+    detail: "Gestion, organisation, management d'équipe et sens du résultat.",
     direction: true,
   },
   {
@@ -39,7 +39,7 @@ export const timeline: Step[] = [
     direction: false,
   },
   {
-    period: 'Aujourd\'hui',
+    period: "Aujourd'hui",
     title: 'DevOps, DevSecOps et automatisation IA',
     detail: 'Linux, Docker, CI/CD, Terraform, Ansible, Python et agents IA. Formation en cours.',
     direction: false,

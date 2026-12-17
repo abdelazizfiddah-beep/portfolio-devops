@@ -9,25 +9,23 @@ import { timeline } from '../data/timeline';
     cherché à cacher ce parcours : c'est lui qui fait la différence.
   </p>
   <ol class="border-line mt-10 ml-2 border-l">
-    {
-      timeline.map((step) => (
-        <li class="reveal relative pb-10 pl-8 last:pb-0">
-          <span
-            class="bg-accent absolute top-1.5 -left-[7px] h-3.5 w-3.5 rounded-full ring-4 ring-[var(--color-bg)]"
-            aria-hidden="true"
-          />
-          <div class="flex flex-wrap items-center gap-3">
-            <p class="text-accent-soft text-sm font-medium">{step.period}</p>
-            {step.direction && (
-              <span class="border-line text-muted rounded-full border px-2 py-0.5 text-xs">
-                Direction
-              </span>
-            )}
-          </div>
-          <h3 class="mt-1 text-lg font-semibold">{step.title}</h3>
-          <p class="text-muted mt-1 max-w-2xl text-sm">{step.detail}</p>
-        </li>
-      ))
-    }
+    {timeline.map((step) => (
+      <li class="reveal relative pb-10 pl-8 last:pb-0">
+        <span
+          class="bg-accent absolute top-1.5 -left-[7px] h-3.5 w-3.5 rounded-full ring-4 ring-[var(--color-bg)]"
+          aria-hidden="true"
+        />
+        <div class="flex flex-wrap items-center gap-3">
+          <p class="text-accent-soft text-sm font-medium">{step.period}</p>
+          {step.direction && (
+            <span class="border-line text-muted rounded-full border px-2 py-0.5 text-xs">
+              Direction
+            </span>
+          )}
+        </div>
+        <h3 class="mt-1 text-lg font-semibold">{step.title}</h3>
+        <p class="text-muted mt-1 max-w-2xl text-sm">{step.detail}</p>
+      </li>
+    ))}
   </ol>
 </section>

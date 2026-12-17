@@ -28,7 +28,9 @@ const { title, status, context, role, stack, problem, action, result, repo } = A
       <dd class="mt-1">{problem}</dd>
     </div>
     <div>
-      <dt class="text-accent-soft text-xs font-semibold tracking-wide uppercase">Ce que j'ai fait</dt>
+      <dt class="text-accent-soft text-xs font-semibold tracking-wide uppercase">
+        Ce que j'ai fait
+      </dt>
       <dd class="mt-1">{action}</dd>
     </div>
     <div>
@@ -41,22 +43,18 @@ const { title, status, context, role, stack, problem, action, result, repo } = A
     </div>
   </dl>
   <ul class="mt-auto flex flex-wrap gap-2 pt-5" aria-label="Stack">
-    {
-      stack.map((s) => (
-        <li class="border-line text-muted rounded-full border px-2.5 py-0.5 text-xs">{s}</li>
-      ))
-    }
+    {stack.map((s) => (
+      <li class="border-line text-muted rounded-full border px-2.5 py-0.5 text-xs">{s}</li>
+    ))}
   </ul>
-  {
-    repo && (
-      <a
-        href={repo}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-accent-soft mt-4 text-sm underline underline-offset-4"
-      >
-        Voir le code
-      </a>
-    )
-  }
+  {repo && (
+    <a
+      href={repo}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="text-accent-soft mt-4 text-sm underline underline-offset-4"
+    >
+      Voir le code
+    </a>
+  )}
 </article>

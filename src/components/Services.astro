@@ -9,6 +9,8 @@ import ServiceCard from './ServiceCard.astro';
     Je pars de votre problème, pas de la technologie. L'outil vient après.
   </p>
   <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-    {services.map((service) => <ServiceCard service={service} />)}
+    {services.map((service) => (
+      <ServiceCard service={service} />
+    ))}
   </div>
 </section>
