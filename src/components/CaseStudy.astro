@@ -1,0 +1,60 @@
+---
+interface Props {
+  title: string;
+  status: string;
+  context: string;
+  role: string;
+  stack: string[];
+  problem: string;
+  action: string;
+  result: string;
+  repo?: string | undefined;
+}
+
+const { title, status, context, role, stack, problem, action, result, repo } = Astro.props;
+---
+
+<article class="border-line bg-surface reveal flex h-full flex-col rounded-xl border p-6">
+  <header class="flex items-start justify-between gap-3">
+    <h3 class="text-xl font-semibold">{title}</h3>
+    <span class="border-line text-muted shrink-0 rounded-full border px-2.5 py-0.5 text-xs">
+      {status}
+    </span>
+  </header>
+  <p class="text-muted mt-2 text-sm">{context}</p>
+  <dl class="mt-5 grid gap-4 text-sm">
+    <div>
+      <dt class="text-accent-soft text-xs font-semibold tracking-wide uppercase">Problème</dt>
+      <dd class="mt-1">{problem}</dd>
+    </div>
+    <div>
+      <dt class="text-accent-soft text-xs font-semibold tracking-wide uppercase">
+        Ce que j'ai fait
+      </dt>
+      <dd class="mt-1">{action}</dd>
+    </div>
+    <div>
+      <dt class="text-accent-soft text-xs font-semibold tracking-wide uppercase">Résultat</dt>
+      <dd class="mt-1">{result}</dd>
+    </div>
+    <div>
+      <dt class="text-accent-soft text-xs font-semibold tracking-wide uppercase">Mon rôle</dt>
+      <dd class="mt-1">{role}</dd>
+    </div>
+  </dl>
+  <ul class="mt-auto flex flex-wrap gap-2 pt-5" aria-label="Stack">
+    {stack.map((s) => (
+      <li class="border-line text-muted rounded-full border px-2.5 py-0.5 text-xs">{s}</li>
+    ))}
+  </ul>
+  {repo && (
+    <a
+      href={repo}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="text-accent-soft mt-4 text-sm underline underline-offset-4"
+    >
+      Voir le code
+    </a>
+  )}
+</article>

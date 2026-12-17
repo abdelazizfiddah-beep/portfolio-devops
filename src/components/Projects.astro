@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import CaseStudy from './CaseStudy.astro';
+
+const entries = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<section id="projets" class="mx-auto max-w-6xl px-5 py-20">
+  <h2 class="text-3xl font-bold tracking-tight">Projets</h2>
+  <p class="text-muted mt-3 max-w-2xl">
+    Quatre cas, lus en trente secondes : le problème, ce que j'ai fait, ce qui en est sorti.
+  </p>
+  <div class="mt-10 grid gap-5 md:grid-cols-2">
+    {entries.map((e) => (
+      <CaseStudy {...e.data} />
+    ))}
+  </div>
+</section>

@@ -1,0 +1,36 @@
+---
+import { nav, site } from '../data/site';
+---
+
+<header class="border-line bg-bg/90 sticky top-0 z-40 border-b backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
+    <a href="#top" class="text-sm font-semibold tracking-tight">
+      {site.name}
+    </a>
+    <nav aria-label="Navigation principale" class="hidden gap-6 text-sm md:flex">
+      {nav.map((item) => (
+        <a href={item.href} class="text-muted hover:text-ink transition-colors">
+          {item.label}
+        </a>
+      ))}
+    </nav>
+    <details class="relative md:hidden">
+      <summary
+        class="border-line text-muted cursor-pointer list-none rounded border px-3 py-1.5 text-sm"
+        aria-label="Ouvrir le menu"
+      >
+        Menu
+      </summary>
+      <nav
+        aria-label="Navigation mobile"
+        class="border-line bg-surface absolute right-0 mt-2 grid w-48 gap-1 rounded-lg border p-2 text-sm"
+      >
+        {nav.map((item) => (
+          <a href={item.href} class="text-muted hover:text-ink rounded px-3 py-2">
+            {item.label}
+          </a>
+        ))}
+      </nav>
+    </details>
+  </div>
+</header>

@@ -1,0 +1,50 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { legal } from '../data/legal';
+import { site } from '../data/site';
+---
+
+<Layout
+  title={`Mentions légales | ${site.name}`}
+  description="Mentions légales et politique de confidentialité."
+>
+  <Header />
+  <main id="contenu" class="mx-auto max-w-3xl px-5 py-16">
+    <h1 class="text-3xl font-bold tracking-tight">Mentions légales</h1>
+    <section class="mt-8 grid gap-2">
+      <h2 class="text-xl font-semibold">Éditeur du site</h2>
+      <p>{legal.editor}</p>
+      <p>Statut : {legal.status}</p>
+      <p>Adresse : {legal.address}</p>
+      <p>SIRET : {legal.siret}</p>
+      <p>Directeur de la publication : {legal.publicationDirector}</p>
+      <p>Contact : {site.email}</p>
+    </section>
+    <section class="mt-8 grid gap-2">
+      <h2 class="text-xl font-semibold">Hébergement</h2>
+      <p>{legal.host}</p>
+    </section>
+    <section class="mt-8 grid gap-2">
+      <h2 class="text-xl font-semibold">Données personnelles</h2>
+      <p>
+        Le formulaire de contact collecte votre nom, votre e-mail et votre message, uniquement pour
+        vous répondre. Ils sont transmis par le service Web3Forms et ne sont ni revendus ni utilisés
+        à d'autres fins. Le site n'utilise ni cookie de suivi ni outil de mesure d'audience.
+      </p>
+      <p>
+        Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant
+        à {site.email}.
+      </p>
+    </section>
+    <section class="mt-8 grid gap-2">
+      <h2 class="text-xl font-semibold">Propriété intellectuelle</h2>
+      <p>
+        Les textes et visuels sont la propriété de leur auteur. Le code source est publié sous
+        licence MIT dans le dépôt GitHub du projet.
+      </p>
+    </section>
+  </main>
+  <Footer />
+</Layout>

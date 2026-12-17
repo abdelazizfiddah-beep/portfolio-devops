@@ -1,0 +1,22 @@
+---
+import { stack } from '../data/stack';
+---
+
+<section id="stack" class="mx-auto max-w-6xl px-5 py-20">
+  <h2 class="text-3xl font-bold tracking-tight">Stack</h2>
+  <p class="text-muted mt-3 max-w-2xl">
+    Les outils que j'utilise ou que je monte en compétence, sans en rajouter pour faire joli.
+  </p>
+  <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    {stack.map((group) => (
+      <div class="border-line bg-surface reveal rounded-xl border p-5">
+        <h3 class="text-accent-soft text-sm font-semibold">{group.name}</h3>
+        <ul class="mt-3 grid gap-1.5 text-sm">
+          {group.items.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+</section>
