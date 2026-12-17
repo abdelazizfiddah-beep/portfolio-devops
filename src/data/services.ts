@@ -48,4 +48,12 @@ export const services: Service[] = [
       'Un état des lieux clair, classé par urgence, puis les corrections les plus rentables mises en place.',
     tech: ['DevSecOps', 'Linux', "Tests d'intrusion de base"],
   },
+  {
+    title: 'Un site web sur mesure, pas un modèle',
+    problem:
+      'Les modèles tout faits se ressemblent, se chargent lentement et ne collent pas à votre activité.',
+    benefit:
+      'Un site conçu pour votre métier : rapide, lisible sur téléphone, sécurisé et que vous pouvez faire évoluer. Je le développe, le mets en ligne et le maintiens.',
+    tech: ['Symfony', 'Angular', 'Astro'],
+  },
 ];

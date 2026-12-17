@@ -8,7 +8,7 @@ import ServiceCard from './ServiceCard.astro';
   <p class="text-muted mt-3 max-w-2xl">
     Je pars de votre problème, pas de la technologie. L'outil vient après.
   </p>
-  <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+  <div class="mt-10 grid gap-5 sm:grid-cols-2 sm:[&>*:last-child]:col-span-2 lg:grid-cols-3 lg:[&>*:last-child]:col-span-3">
     {services.map((service) => (
       <ServiceCard service={service} />
     ))}
