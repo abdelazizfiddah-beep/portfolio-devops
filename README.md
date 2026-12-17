@@ -1,7 +1,6 @@
 # portfolio-devops
 
 [![CI](https://github.com/abdelazizfiddah-beep/portfolio-devops/actions/workflows/ci.yml/badge.svg)](https://github.com/abdelazizfiddah-beep/portfolio-devops/actions/workflows/ci.yml)
-[![Deploy](https://github.com/abdelazizfiddah-beep/portfolio-devops/actions/workflows/deploy.yml/badge.svg)](https://github.com/abdelazizfiddah-beep/portfolio-devops/actions/workflows/deploy.yml)
 ![Astro](https://img.shields.io/badge/Astro-7-BC52EE?logo=astro&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)
@@ -77,17 +76,22 @@ La clé Web3Forms est publique par conception. Elle est liée à l'adresse e-mai
 
 ## Déploiement
 
-Hébergement sur Vercel, déploiement par GitHub Actions (`.github/workflows/deploy.yml`) à chaque merge sur `main`.
+Hébergement sur Vercel, relié au dépôt par l'intégration Git (application GitHub de Vercel, accès limité à ce seul dépôt).
 
-1. Créer un projet sur Vercel et le lier au dépôt (`npx vercel link` en local, qui génère `.vercel/project.json`).
-2. Dans GitHub, `Settings > Secrets and variables > Actions`, ajouter : `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`.
-3. Dans Vercel, `Settings > Environment Variables`, renseigner les variables `PUBLIC_*`.
-4. Pousser sur `main`.
+- Chaque push sur `main` déclenche un déploiement en production.
+- Chaque pull request obtient une URL d'aperçu.
+- La CI (`.github/workflows/ci.yml`) valide le code avant la fusion. Avec la protection de `main`, rien n'est déployé sans CI verte.
+
+Mise en place :
+
+1. Importer le dépôt sur Vercel (`vercel.com/new`). Le preset Astro est détecté automatiquement.
+2. Dans `Settings > Environment Variables`, renseigner les variables `PUBLIC_*` (voir plus haut).
+3. Pousser sur `main`.
 
 ## Sécurité
 
 - En-têtes dans `vercel.json` : CSP stricte (`script-src 'self'`, `style-src 'self'`), `X-Frame-Options: DENY`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, HSTS.
-- Aucun secret dans le dépôt. Les tokens de déploiement vivent dans les GitHub Secrets.
+- Aucun secret dans le dépôt, aucun token de déploiement : l'intégration Git de Vercel s'en charge.
 - Dependabot met à jour les dépendances npm et les actions GitHub.
 - Politique de signalement : voir `SECURITY.md`.
 - Vérifier les en-têtes après déploiement : `curl -sI https://VOTRE-SITE.vercel.app`.
