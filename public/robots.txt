@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio-devops-two.vercel.app/sitemap-index.xml
+Sitemap: https://fiddah-devops.pages.dev/sitemap-index.xml
