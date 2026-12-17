@@ -1,7 +1,7 @@
 # portfolio-devops
 
-[![CI](https://github.com/VOTRE-COMPTE/portfolio-devops/actions/workflows/ci.yml/badge.svg)](https://github.com/VOTRE-COMPTE/portfolio-devops/actions/workflows/ci.yml)
-[![Deploy](https://github.com/VOTRE-COMPTE/portfolio-devops/actions/workflows/deploy.yml/badge.svg)](https://github.com/VOTRE-COMPTE/portfolio-devops/actions/workflows/deploy.yml)
+[![CI](https://github.com/abdelazizfiddah-beep/portfolio-devops/actions/workflows/ci.yml/badge.svg)](https://github.com/abdelazizfiddah-beep/portfolio-devops/actions/workflows/ci.yml)
+[![Deploy](https://github.com/abdelazizfiddah-beep/portfolio-devops/actions/workflows/deploy.yml/badge.svg)](https://github.com/abdelazizfiddah-beep/portfolio-devops/actions/workflows/deploy.yml)
 ![Astro](https://img.shields.io/badge/Astro-7-BC52EE?logo=astro&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)
@@ -34,7 +34,7 @@ Le dépôt est traité comme un projet client : intégration continue, déploiem
 Prérequis : Node.js 22.12 ou plus récent.
 
 ```bash
-git clone https://github.com/VOTRE-COMPTE/portfolio-devops.git
+git clone https://github.com/abdelazizfiddah-beep/portfolio-devops.git
 cd portfolio-devops
 npm ci
 cp .env.example .env
