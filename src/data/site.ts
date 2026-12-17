@@ -6,7 +6,7 @@ export const site = {
   locale: 'fr_FR',
   location: 'Allier (03), France',
   email: import.meta.env.PUBLIC_CONTACT_EMAIL ?? 'contact@example.com',
-  github: import.meta.env.PUBLIC_GITHUB_URL ?? 'https://github.com/',
+  github: import.meta.env.PUBLIC_GITHUB_URL ?? 'https://github.com/abdelazizfiddah-beep',
   linkedin: import.meta.env.PUBLIC_LINKEDIN_URL ?? 'https://www.linkedin.com/',
   web3formsKey: import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '',
 };
