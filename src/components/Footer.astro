@@ -1,0 +1,18 @@
+---
+import { site } from '../data/site';
+const year = new Date().getFullYear();
+---
+
+<footer class="border-line border-t">
+  <div
+    class="text-muted mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-8 text-sm"
+  >
+    <p>© {year} {site.name}</p>
+    <nav aria-label="Pied de page" class="flex gap-5">
+      <a href="/mentions-legales" class="hover:text-ink">Mentions légales</a>
+      <a href={site.github} rel="noopener noreferrer" target="_blank" class="hover:text-ink">
+        Code source
+      </a>
+    </nav>
+  </div>
+</footer>

@@ -1,0 +1,49 @@
+---
+import { site } from '../data/site';
+---
+
+<section id="top" class="mx-auto max-w-6xl px-5 pt-20 pb-24 md:pt-28">
+  <p
+    class="border-line text-accent-soft inline-block rounded-full border px-3 py-1 text-xs font-medium tracking-wide"
+  >
+    DevOps &amp; AI Automation
+  </p>
+  <h1 class="mt-6 max-w-3xl text-4xl font-bold tracking-tight text-balance md:text-6xl">
+    Je déploie, automatise et sécurise l'informatique des petites structures.
+  </h1>
+  <p class="text-muted mt-6 max-w-2xl text-lg text-pretty">
+    J'ai dirigé des équipes et tenu des objectifs clients pendant plus de trente ans. Quand un outil
+    tombe en panne, c'est du chiffre d'affaires qui s'arrête : je le sais. Aujourd'hui je construis
+    des infrastructures et des automatisations qui tiennent, et j'explique chaque choix en français
+    clair.
+  </p>
+  <ul class="text-muted mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+    <li>30 ans de direction et de relation client</li>
+    <li>Titre professionnel DWWM</li>
+    <li>Docker, GitHub Actions, Python</li>
+  </ul>
+  <div class="mt-10 flex flex-wrap items-center gap-4">
+    <a
+      href="#contact"
+      class="bg-accent rounded-lg px-6 py-3 text-sm font-semibold text-white transition hover:brightness-110"
+    >
+      Discutons de votre projet
+    </a>
+    <a
+      href={site.github}
+      rel="noopener noreferrer"
+      target="_blank"
+      class="border-line hover:border-accent-soft rounded-lg border px-5 py-3 text-sm"
+    >
+      GitHub
+    </a>
+    <a
+      href={site.linkedin}
+      rel="noopener noreferrer"
+      target="_blank"
+      class="border-line hover:border-accent-soft rounded-lg border px-5 py-3 text-sm"
+    >
+      LinkedIn
+    </a>
+  </div>
+</section>
