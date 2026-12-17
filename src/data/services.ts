@@ -1,0 +1,51 @@
+export interface Service {
+  title: string;
+  problem: string;
+  benefit: string;
+  tech: string[];
+}
+
+export const services: Service[] = [
+  {
+    title: 'Mises en ligne sans stress',
+    problem: 'Chaque mise à jour du site ou de l\'application est un moment d\'angoisse.',
+    benefit:
+      'Un pipeline qui teste et publie automatiquement. Une erreur est bloquée avant d\'atteindre vos clients.',
+    tech: ['GitHub Actions', 'GitLab CI'],
+  },
+  {
+    title: 'Des applications qui tournent partout pareil',
+    problem: '« Chez moi ça marche » : le classique qui coûte des heures.',
+    benefit:
+      'Votre application est empaquetée une fois et se lance à l\'identique sur chaque machine ou serveur.',
+    tech: ['Docker', 'Kubernetes'],
+  },
+  {
+    title: 'Un serveur reconstruit en quelques minutes',
+    problem: 'Le jour où le serveur tombe, personne ne sait plus comment il était configuré.',
+    benefit:
+      'Votre infrastructure est décrite dans des fichiers versionnés. On la recrée à l\'identique, sans mémoire humaine.',
+    tech: ['Terraform', 'Ansible'],
+  },
+  {
+    title: 'Fini les saisies en double',
+    problem: 'Devis, factures, relances, exports : des heures de copier-coller chaque semaine.',
+    benefit:
+      'Vos outils se parlent. Les tâches répétitives partent toutes seules, avec une trace de ce qui a été fait.',
+    tech: ['n8n', 'Python', 'APIs'],
+  },
+  {
+    title: 'Un assistant IA qui connaît votre métier',
+    problem: 'Les réponses types, le tri des demandes et les comptes rendus prennent un temps fou.',
+    benefit:
+      'Un agent IA branché sur vos process, avec validation humaine aux étapes sensibles. Modèles locaux possibles si vos données doivent rester chez vous.',
+    tech: ['Claude', 'GPT', 'Ollama'],
+  },
+  {
+    title: 'Un audit sécurité sans jargon',
+    problem: 'Mots de passe partagés, sauvegardes jamais testées, accès jamais retirés.',
+    benefit:
+      'Un état des lieux clair, classé par urgence, puis les corrections les plus rentables mises en place.',
+    tech: ['DevSecOps', 'Linux', 'Tests d\'intrusion de base'],
+  },
+];

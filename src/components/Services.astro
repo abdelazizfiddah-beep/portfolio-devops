@@ -1,0 +1,14 @@
+---
+import { services } from '../data/services';
+import ServiceCard from './ServiceCard.astro';
+---
+
+<section id="services" class="mx-auto max-w-6xl px-5 py-20">
+  <h2 class="text-3xl font-bold tracking-tight">Ce que je règle pour vous</h2>
+  <p class="text-muted mt-3 max-w-2xl">
+    Je pars de votre problème, pas de la technologie. L'outil vient après.
+  </p>
+  <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    {services.map((service) => <ServiceCard service={service} />)}
+  </div>
+</section>
