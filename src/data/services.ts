@@ -49,6 +49,13 @@ export const services: Service[] = [
     tech: ['DevSecOps', 'Linux', "Tests d'intrusion de base"],
   },
   {
+    title: 'Des équipes à l’aise avec leurs outils',
+    problem: 'Un outil livré mais jamais adopté : chacun garde ses anciennes habitudes.',
+    benefit:
+      'À chaque livraison, une prise en main avec vos équipes : chacun refait les gestes, reçoit un guide d’une page, et un référent est désigné chez vous. Ensuite, un accompagnement si vous le souhaitez, et des ateliers pour une équipe sur demande.',
+    tech: ['Prise en main', 'Guides pratiques', 'Accompagnement'],
+  },
+  {
     title: 'Un site web sur mesure, pas un modèle',
     problem:
       'Les modèles tout faits se ressemblent, se chargent lentement et ne collent pas à votre activité.',
