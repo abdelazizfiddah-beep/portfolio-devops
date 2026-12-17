@@ -1,0 +1,21 @@
+export const site = {
+  name: 'Abdelazize Fiddah',
+  title: 'Abdelazize Fiddah | DevOps & AI Automation pour TPE/PME',
+  description:
+    'Freelance DevOps et automatisation IA pour TPE/PME en France et en Algérie. Pipelines CI/CD, Docker, automatisation de processus, agents IA. 30 ans de direction et de relation client.',
+  locale: 'fr_FR',
+  location: 'Allier (03), France',
+  email: import.meta.env.PUBLIC_CONTACT_EMAIL ?? 'contact@example.com',
+  github: import.meta.env.PUBLIC_GITHUB_URL ?? 'https://github.com/',
+  linkedin: import.meta.env.PUBLIC_LINKEDIN_URL ?? 'https://www.linkedin.com/',
+  web3formsKey: import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '',
+};
+
+export const nav = [
+  { href: '#services', label: 'Services' },
+  { href: '#projets', label: 'Projets' },
+  { href: '#parcours', label: 'Parcours' },
+  { href: '#stack', label: 'Stack' },
+  { href: '#a-propos', label: 'À propos' },
+  { href: '#contact', label: 'Contact' },
+];
