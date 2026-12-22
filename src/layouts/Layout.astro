@@ -10,7 +10,7 @@ interface Props {
 
 const { title = site.title, description = site.description, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const ogImage = new URL('/og-image.png', Astro.site).href;
+const ogImage = new URL('/og-image.png?v=2', Astro.site).href;
 
 const jsonLd = {
   '@context': 'https://schema.org',
